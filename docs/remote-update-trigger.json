@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "active": true,
+  "active": false,
   "forceUpdate": false,
   "latestVersion": "1.0.3",
   "tagName": "v1.0.3",
   "titleAr": "تحديث متاح — Hayyan Shield v1.0.3",
   "titleEn": "Update Available — Hayyan Shield v1.0.3",
-  "releaseNotes": "<div align=\"center\">\n  <img src=\"https://raw.githubusercontent.com/Hayan-AL/hayyan-shield-releases/main/docs/assets/hayyan-shield-icon.png\" alt=\"Hayyan Shield\" width=\"112\" />\n  <h1>Hayyan Shield v1.0.3</h1>\n  <p>Official compiled binary distribution &amp; integrity verification • التوزيع الرسمي المعتمد للتطبيق</p>\n  <p><img src=\"https://img.shields.io/badge/Version-v1.0.3-18C995?style=for-the-badge\" alt=\"Version v1.0.3\" /> <img src=\"https://img.shields.io/badge/Android-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white\" alt=\"Android APK\" /> <img src=\"https://img.shields.io/badge/SHA--256-Verified-0EA5E9?style=for-the-badge\" alt=\"SHA-256 Verified\" /> <img src=\"https://img.shields.io/badge/Released-2026--12--10-1F2937?style=for-the-badge\" alt=\"Release Date 2026-12-10\" /></p>\n  <p><a href=\"https://github.com/Hayan-AL/hayyan-shield-releases/releases/download/v1.0.3/Hayyan-Shield-v1.0.3-Android.apk\"><strong>⬇️ Download Android APK (33.29 MB)</strong></a></p>\n</div>\n---\n## ✨ Release Notes / ملاحظات الإصدار\n> [!NOTE]\n> تحديث صيانة وتحسينات عامة في هذا الإصدار.\n## 📦 Downloads & SHA-256 Verification\n| Platform | Package | Size | Direct Download | SHA-256 Checksum |\n| --- | --- | --- | --- | --- |\n| 🤖 **Android APK** | `Hayyan-Shield-v1.0.3-Android.apk` | 33.29 MB | [⬇️ Download](https://github.com/Hayan-AL/hayyan-shield-releases/releases/download/v1.0.3/Hayyan-Shield-v1.0.3-Android.apk) | `8d63851aaf6b70441f8f5a585f993d61ebe2503da9f6cbc68e75fdd2b76f8370` |\n## 📱 Supported Platforms & Details\n- **Release:** `Hayyan Shield v1.0.3`\n- **Tag:** `v1.0.3`\n- **Date:** 2026-12-10\n- **Developer:** Hayan\n- 🤖 **Android** (`.apk`)\n## 📲 Installation & Update Guide / دليل التثبيت والتحديث\n### Android (`.apk`)\n1. Download `Hayyan-Shield-v1.0.3-Android.apk` from the **Assets** list or download link above.\n2. Verify its SHA-256 checksum matches `8d63851aaf6b70441f8f5a585f993d61ebe2503da9f6cbc68e75fdd2b76f8370`.\n3. Open the `.apk` file on your Android device and approve installation.\n\n> [!TIP]\n> **Updating safely:** Install the new APK directly over your existing app without uninstalling first so your data stays intact.\n\n## ©️ Copyright & Proprietary Software Notice\n**Copyright © 2026 Hayan Al-Saqa. All Rights Reserved.**\n> Hayyan Shield is proprietary software. Unauthorized copying, redistribution, modification, or commercial reuse of the application and its protected materials is prohibited without prior written permission. Third-party components remain subject to their respective licenses.",
+  "releaseNotes": "Hayyan Shield v1.0.3\nOfficial compiled binary distribution & integrity verification • التوزيع الرسمي المعتمد للتطبيق\n⬇️ Download Android APK (33.29 MB)\n## ✨ Release Notes / ملاحظات الإصدار\n> [!NOTE]\n> تحديث صيانة وتحسينات عامة في هذا الإصدار.",
   "androidApkUrl": "https://github.com/Hayan-AL/hayyan-shield-releases/releases/download/v1.0.3/Hayyan-Shield-v1.0.3-Android.apk",
   "androidFileName": "Hayyan-Shield-v1.0.3-Android.apk",
   "androidSizeBytes": 34903396,
@@ -17,5 +17,5 @@
   "windowsSizeBytes": 0,
   "windowsSha256": "",
   "releaseUrl": "https://github.com/Hayan-AL/hayyan-shield-releases/releases/tag/v1.0.3",
-  "updatedAt": "2026-12-10T15:37:26.519Z"
+  "updatedAt": "2026-12-10T16:59:10.657Z"
 }
