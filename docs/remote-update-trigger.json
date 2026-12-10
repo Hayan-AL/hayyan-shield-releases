@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "active": false,
+  "active": true,
   "forceUpdate": false,
   "latestVersion": "1.0.3",
   "tagName": "v1.0.3",
@@ -17,5 +17,5 @@
   "windowsSizeBytes": 0,
   "windowsSha256": "",
   "releaseUrl": "https://github.com/Hayan-AL/hayyan-shield-releases/releases/tag/v1.0.3",
-  "updatedAt": "2026-12-10T15:37:01.426Z"
+  "updatedAt": "2026-12-10T15:37:26.519Z"
 }
