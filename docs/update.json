@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "testMode": false,
+  "forceUpdate": false,
+  "latestVersion": "1.0.3",
+  "tagName": "v1.0.3",
+  "titleAr": "تحديث جديد متاح — Hayyan Shield v1.0.3",
+  "titleEn": "Update Available — Hayyan Shield v1.0.3",
+  "releaseNotes": "",
+  "androidApkUrl": "https://github.com/Hayan-AL/hayyan-shield-releases/releases/download/v1.0.3/Hayyan-Shield-v1.0.3-Android.apk",
+  "androidFileName": "Hayyan-Shield-v1.0.3-Android.apk",
+  "androidSizeBytes": 35547652,
+  "androidSha256": "e52b5340bfcff2190bc654538d2b1f51324df31df8db736eef0bf64646c5a3f9",
+  "androidVersionCode": 12,
+  "windowsZipUrl": "",
+  "windowsFileName": "",
+  "windowsSizeBytes": 0,
+  "windowsSha256": "",
+  "releaseUrl": "https://github.com/Hayan-AL/hayyan-shield-releases/releases/tag/v1.0.3",
+  "updatedAt": "2026-12-11T14:28:37.278Z"
+}
