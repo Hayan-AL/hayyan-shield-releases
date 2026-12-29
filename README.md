@@ -1,9 +1,9 @@
 <div align="center">
   <img src="docs/assets/hayyan-shield-icon.png" alt="Hayyan Shield" width="112" />
-  <h1>Hayyan Shield v1.0.6</h1>
+  <h1>Hayyan Shield v1.0.8</h1>
   <p><strong>Privacy-First Isolated Browser &amp; Security Shield • متصفح محمي ومعزول للخصوصية والأمان على Android وWindows</strong></p>
-  <p><img src="https://img.shields.io/badge/Version-v1.0.6-18C995?style=for-the-badge" alt="Version v1.0.6" /> <img src="https://img.shields.io/badge/Android-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android APK" /> <img src="https://img.shields.io/badge/SHA--256-Verified-0EA5E9?style=for-the-badge" alt="SHA-256 Verified" /> <img src="https://img.shields.io/badge/Released-2026--12--16-1F2937?style=for-the-badge" alt="Release Date 2026-12-16" /></p>
-  <p><a href="https://github.com/Hayan-AL/hayyan-shield-releases/releases/download/v1.0.6/Hayyan-Shield-v1.0.6-Android.apk"><strong>⬇️ Download Android APK (34.53 MB)</strong></a></p>
+  <p><img src="https://img.shields.io/badge/Version-v1.0.8-18C995?style=for-the-badge" alt="Version v1.0.8" /> <img src="https://img.shields.io/badge/Android-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android APK" /> <img src="https://img.shields.io/badge/SHA--256-Verified-0EA5E9?style=for-the-badge" alt="SHA-256 Verified" /> <img src="https://img.shields.io/badge/Released-2026--12--29-1F2937?style=for-the-badge" alt="Release Date 2026-12-29" /></p>
+  <p><a href="https://github.com/Hayan-AL/hayyan-shield-releases/releases/download/v1.0.8/2.apk"><strong>⬇️ Download Android APK (34.58 MB)</strong></a></p>
 </div>
 ---
 > [!IMPORTANT]
@@ -26,22 +26,22 @@
 | **💬 Chat & Text Decoration** | Live Arabic & English decoration engine (21 Arabic styles, 24 frames, 22 English styles) preserving mentions, URLs, and emojis. | محرك زخرفة فوري عربي وإنجليزي (أكثر من 60 نمطاً وإطاراً) مع حماية المنشن والروابط والإيموجي. |
 | **📥 Downloads, Backups & Updates** | Direct media download with progress & quarantine, on-device video upload conversion, full backup export/restore, and SHA-256 verified in-app updates. | تنزيل مباشر للوسائط مع شريط التقدم، تجهيز رفع الفيديو، تصدير/استيراد النسخ الاحتياطية، وتحديث تلقائي من GitHub. |
 | **🌍 Platforms & Localization** | Native bilingual **Arabic (RTL)** and **English (LTR)** UI with dark/light styling on **Android** and **Windows**. | واجهة عربية (RTL) وإنجليزية (LTR) كاملة بتصميم متجاوب على **Android** و**Windows**. |
-## ✨ Latest Release — Hayyan Shield v1.0.6
+## ✨ Latest Release — Hayyan Shield v1.0.8
 > [!NOTE]
 > تحديث صيانة وتحسينات عامة في هذا الإصدار.
 ## 📦 Official Downloads & Verification
-Latest files are hosted on the [GitHub Releases page](https://github.com/Hayan-AL/hayyan-shield-releases/releases/tag/v1.0.6).
+Latest files are hosted on the [GitHub Releases page](https://github.com/Hayan-AL/hayyan-shield-releases/releases/tag/v1.0.8).
 | Platform | Package | Size | Direct Download | SHA-256 Checksum |
 | --- | --- | --- | --- | --- |
-| 🤖 **Android APK** | `Hayyan-Shield-v1.0.6-Android.apk` | 34.53 MB | [⬇️ Download](https://github.com/Hayan-AL/hayyan-shield-releases/releases/download/v1.0.6/Hayyan-Shield-v1.0.6-Android.apk) | `071d823b38801258ed78466b50d9d2d652c2205c57197fe8796db9797ad4b43f` |
+| 🤖 **Android APK** | `2.apk` | 34.58 MB | [⬇️ Download](https://github.com/Hayan-AL/hayyan-shield-releases/releases/download/v1.0.8/2.apk) | `060dc4da298081ef815f6fa6a82caddb356b937f445a51cdae7cbfb8880d79a5` |
 ## ✅ Verified Platform Requirements
 
 - **Android:** Compiled release package (`arm64-v8a, armeabi-v7a, x86_64`).
 
 ## 📲 Installation & Safe Update Instructions / دليل التثبيت والتحديث
 ### Android (`.apk`)
-1. Download `Hayyan-Shield-v1.0.6-Android.apk` from [Releases](https://github.com/Hayan-AL/hayyan-shield-releases/releases/tag/v1.0.6).
-2. Verify SHA-256: `071d823b38801258ed78466b50d9d2d652c2205c57197fe8796db9797ad4b43f`
+1. Download `2.apk` from [Releases](https://github.com/Hayan-AL/hayyan-shield-releases/releases/tag/v1.0.8).
+2. Verify SHA-256: `060dc4da298081ef815f6fa6a82caddb356b937f445a51cdae7cbfb8880d79a5`
 3. Tap the downloaded `.apk` on your Android device and approve installation (or update directly from inside Hayyan Shield).
 
 > [!TIP]
@@ -51,6 +51,7 @@ Latest files are hosted on the [GitHub Releases page](https://github.com/Hayan-A
 
 | Release | Date | Package |
 | --- | --- | --- |
+| [`Hayyan Shield v1.0.8`](https://github.com/Hayan-AL/hayyan-shield-releases/releases/tag/v1.0.8) | 2026-12-29 | [2.apk](https://github.com/Hayan-AL/hayyan-shield-releases/releases/download/v1.0.8/2.apk) (34.58 MB) |
 | [`Hayyan Shield v1.0.6`](https://github.com/Hayan-AL/hayyan-shield-releases/releases/tag/v1.0.6) | 2026-12-16 | [Hayyan-Shield-v1.0.6-Android.apk](https://github.com/Hayan-AL/hayyan-shield-releases/releases/download/v1.0.6/Hayyan-Shield-v1.0.6-Android.apk) (34.53 MB) |
 | [`Hayyan Shield v1.0.5`](https://github.com/Hayan-AL/hayyan-shield-releases/releases/tag/v1.0.5) | 2026-12-16 | [Hayyan-Shield-v1.0.5-Android.apk](https://github.com/Hayan-AL/hayyan-shield-releases/releases/download/v1.0.5/Hayyan-Shield-v1.0.5-Android.apk) (34.53 MB) |
 | [`Hayyan Shield v1.0.4`](https://github.com/Hayan-AL/hayyan-shield-releases/releases/tag/v1.0.4) | 2026-12-16 | [Hayyan-Shield-v1.0.4-Android.apk](https://github.com/Hayan-AL/hayyan-shield-releases/releases/download/v1.0.4/Hayyan-Shield-v1.0.4-Android.apk) (34.53 MB) |
